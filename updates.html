@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reunion Updates · Borne Family Reunion</title>
+<meta name="description" content="The latest news from the Borne Family Reunion planning committee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<main class="stage">
+<header class="phero">
+  <div class="bg" aria-hidden="true"></div>
+  <div id="nav-slot"></div>
+  <div class="phero-body">
+    <p class="sub">Planning committee</p>
+    <h1>Reunion<br>updates</h1>
+    <p class="lede">Everything the planning committee has shared so far: hotel, food, photos and the date as soon as it is final.</p>
+    
+  </div>
+</header>
+
+<section class="sec wrap" aria-labelledby="uh3" style="padding-top:44px;padding-bottom:40px">
+  <h2 class="sr" id="uh3">All updates</h2><p class="lede">Latest first. Check back often as the date gets closer.</p>
+  <div class="pills" role="group" aria-label="Filter updates">
+    <button class="pill" data-ufilter="all" aria-selected="true">All</button>
+    <button class="pill" data-ufilter="planning" aria-selected="false">Planning</button>
+    <button class="pill" data-ufilter="travel" aria-selected="false">Travel</button>
+    <button class="pill" data-ufilter="food" aria-selected="false">Food</button>
+    <button class="pill" data-ufilter="family" aria-selected="false">Family</button>
+  </div>
+  <div class="posts"><article class="card apost" id="save-the-date" data-cat="planning"><div class="side"><time>Dec 17</time><span>Latest</span></div><div><h2>Save the date is coming soon</h2><p>We are locking in the weekend and the venue in New Orleans. As soon as it is final, the date and address go right here, and RSVPs open for every household.</p><a class="btn solid" href="events.html#rsvp">See RSVP details</a></div></article><article class="card apost" id="hotel" data-cat="travel"><div class="side"><time>Dec 17</time><span>Travel</span></div><div><h2>Hotel block</h2><p>A group rate is being set up for out-of-town family. Booking details, the rate and the cutoff date will be posted here as soon as the hotel confirms.</p><a class="btn solid" href="events.html#schedule">See the schedule</a></div></article><article class="card apost" id="potluck" data-cat="food"><div class="side"><time>Dec 10</time><span>Food</span></div><div><h2>Potluck dish sign-up</h2><p>Gumbo, jambalaya, red beans, pies. Tell us what you are bringing so we do not end up with five pots of the same thing. Reply to the committee email with your dish and how many it serves.</p><a class="btn solid" href="mailto:reunion@example.com?subject=Potluck%20dish">Sign up for a dish</a></div></article><article class="card apost" id="photos" data-cat="family"><div class="side"><time>Dec 3</time><span>Family</span></div><div><h2>Send us your family photos</h2><p>Old prints and new snapshots are going into a gallery and a family tree poster for the big day. Scans are best, but phone pictures of prints work too.</p><a class="btn solid" href="gallery.html">See the gallery</a></div></article><article class="card apost" id="committee" data-cat="planning"><div class="side"><time>Nov 21</time><span>Planning</span></div><div><h2>Planning committee is formed</h2><p>A first group of cousins has volunteered to plan the weekend. Want to help with food, music, kids activities or the family history table? Let us know.</p><a class="btn solid" href="mailto:reunion@example.com?subject=Volunteer">Volunteer to help</a></div></article></div>
+</section>
+<section class="wrap" style="padding-bottom:clamp(64px,8vw,110px)" aria-labelledby="sub-h">
+  <div class="formcard">
+    <h2 id="sub-h" style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:.9;letter-spacing:-.03em">Get updates by email</h2>
+    <p class="lede" style="margin-top:14px">Tell us where to send the news and we will add you to the list.</p>
+    <form class="form" data-mail data-subject="Add me to the Borne reunion email list">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <div class="full"><button class="btn solid big" type="submit" style="border:0">Add me to the list</button><p class="form-msg" role="status"></p></div>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

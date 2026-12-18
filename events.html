@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Reunion · Borne Family Reunion</title>
+<meta name="description" content="Dates, schedule, hotel and RSVP for the Borne Family Reunion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<main class="stage">
+<header class="phero">
+  <div class="bg" aria-hidden="true"></div>
+  <div id="nav-slot"></div>
+  <div class="phero-body">
+    <p class="sub">Reunion 2027 · New Orleans, Louisiana</p>
+    <h1>Come home<br>this summer</h1>
+    <p class="lede">Three days, one family, one big table. Here is everything you need: dates, the schedule, where to stay and how to let us know you are coming.</p>
+    <div class="btns"><a class="btn solid big" href="#rsvp">RSVP now <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn glass big" href="#schedule" style="background:rgba(18,12,30,.4)">View schedule</a></div>
+  </div>
+</header>
+
+<div class="wrap facts">
+  <div class="card fact"><small>Save the date</small><b>Dates TBA</b><span>Summer 2027 · final dates coming soon</span></div>
+  <div class="card fact"><small>Where</small><b>[Venue name]</b><span>New Orleans, Louisiana</span></div>
+  <div class="card fact"><small>RSVP by</small><b>[Date]</b><span>Registration [$ per adult]</span></div>
+</div>
+
+<section class="sec wrap" id="schedule" aria-labelledby="sch-h">
+  <div class="split"><h2 class="big" id="sch-h">Three days of<br>being together</h2><p class="lede">Times and places may shift a little as plans firm up. Check back here, or watch the family group.</p></div>
+  <div data-tabs>
+    <div class="tabs" role="tablist" aria-label="Reunion days">
+      <button class="pill" role="tab" id="t-fri" aria-controls="p-fri" aria-selected="true">Friday</button>
+      <button class="pill" role="tab" id="t-sat" aria-controls="p-sat" aria-selected="false">Saturday</button>
+      <button class="pill" role="tab" id="t-sun" aria-controls="p-sun" aria-selected="false">Sunday</button>
+    </div>
+    <div class="panel" id="p-fri" role="tabpanel" aria-labelledby="t-fri"><ul class="sched"><li class="card"><span class="tm">[Time]</span><div><h3>Check-in and registration</h3><p>Pick up name tags, reunion T-shirts and the weekend booklet at the hospitality table.</p></div></li><li class="card"><span class="tm">[Time]</span><div><h3>Welcome home crawfish boil</h3><p>Casual dinner, music and the first round of hugs. Find your branch on the family tree wall.</p></div></li><li class="card"><span class="tm">[Time]</span><div><h3>Old photo night</h3><p>Bring your shoebox photos. We will scan them on site and play "Who is that?"</p></div></li></ul></div>
+    <div class="panel" id="p-sat" role="tabpanel" aria-labelledby="t-sat" hidden><ul class="sched"><li class="card"><span class="tm">[Time]</span><div><h3>Family picnic</h3><p>Games for the kids, cards and dominoes for the grown folks, and plenty of food off the grill.</p></div></li><li class="card"><span class="tm">[Time]</span><div><h3>The generations photo</h3><p>Everyone in reunion colors, grouped by generation, then all together under the oak.</p></div></li><li class="card"><span class="tm">[Time]</span><div><h3>Reunion banquet</h3><p>Dinner, the family history presentation, honoring our elders and dancing.</p></div></li></ul></div>
+    <div class="panel" id="p-sun" role="tabpanel" aria-labelledby="t-sun" hidden><ul class="sched"><li class="card"><span class="tm">[Time]</span><div><h3>Family worship service</h3><p>Worship together, with a memorial moment for those we have lost since the last reunion.</p></div></li><li class="card"><span class="tm">[Time]</span><div><h3>Farewell brunch</h3><p>One last meal, the hand-off to the next host family, and safe-travel prayers.</p></div></li></ul></div>
+  </div>
+  <div class="cards2">
+    <article class="card"><span class="kick">Stay</span><h3>[Host hotel]</h3><p>Ask for the Borne Family Reunion block rate. Book by [date]. See the <a href="updates.html#hotel" style="color:var(--gold);font-weight:600">hotel update</a> for details.</p></article>
+    <article class="card"><span class="kick">Getting there</span><h3>Travel and directions</h3><p>Nearest airport: Louis Armstrong New Orleans International (MSY). Carpools will be organized in the family group.</p></article>
+  </div>
+</section>
+
+<section class="sec wrap" id="rsvp" aria-labelledby="rsvp-h" style="padding-top:0;scroll-margin-top:20px">
+  <div class="formcard">
+    <h2 id="rsvp-h" style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4rem);line-height:.9;letter-spacing:-.03em">Count us in</h2>
+    <p class="lede" style="margin-top:14px">One form per household, please. We will follow up with payment details and T-shirt pickup.</p>
+    <form class="form" data-mail data-subject="Borne reunion RSVP">
+      <label>Head of household<input name="head" required autocomplete="name"></label>
+      <label>Email or phone<input name="contact" required autocomplete="email"></label>
+      <label>Family branch<select name="branch"><option>First branch</option><option>Second branch</option><option>Third branch</option><option>More than one</option></select></label>
+      <label>Traveling from<input name="from" placeholder="City, State"></label>
+      <label>Adults<input name="adults" type="number" min="0" value="1"></label>
+      <label>Children (under 12)<input name="kids" type="number" min="0" value="0"></label>
+      <label class="full">Names and T-shirt sizes<textarea name="names" placeholder="One per line, for example: Marie Borne, M"></textarea></label>
+      <div class="full"><button class="btn solid big" type="submit" style="border:0">Send my RSVP</button><p class="form-msg" role="status"></p></div>
+    </form>
+  </div>
+</section>
+
+<section class="sec wrap" style="padding-top:0" aria-labelledby="past-h">
+  <div class="split"><h2 class="big" id="past-h">Where we have<br>gathered</h2><p class="lede">A look back at reunions past. Add the year, the place and the photos you have.</p></div>
+  <div class="past">
+    <a class="card" href="gallery.html"><b>[Year]</b><span>[City, State]</span><em>Photos</em></a>
+    <a class="card" href="gallery.html"><b>[Year]</b><span>[City, State]</span><em>Photos</em></a>
+    <a class="card" href="gallery.html"><b>[Year]</b><span>[City, State]</span><em>Photos</em></a>
+    <a class="card" href="story.html#e1950"><b>The first</b><span>Where it all started</span><em>Story</em></a>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

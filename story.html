@@ -24,7 +24,24 @@
 </header>
 
 <div class="wrap" style="padding-top:36px"><div class="pills" role="navigation" aria-label="Jump to an era">
-  <a class="pill" href="#before">Before memory</a><a class="pill" href="#e1800">1800s</a><a class="pill" href="#e1900">1900 – 1949</a><a class="pill" href="#e1950">1950 – 1999</a><a class="pill" href="#e2000">2000 – today</a><a class="pill on" href="#share">Add a story +</a></div></div>
+  <a class="pill" href="#generations">Generations</a><a class="pill" href="#before">Before memory</a><a class="pill" href="#e1800">1800s</a><a class="pill" href="#e1900">1900 – 1949</a><a class="pill" href="#e1950">1950 – 1999</a><a class="pill" href="#e2000">2000 – today</a><a class="pill on" href="#share">Add a story +</a></div></div>
+<section class="era-block gen-sec wrap" id="generations" aria-labelledby="gen-h">
+  <div class="head"><div><span class="era-tag">Generations</span><h2 id="gen-h">Parents, children,<br>grandchildren</h2></div><p class="lede">Pick a branch of the family and see it laid out by generation, oldest at the top. Open anyone to meet their parents, siblings, spouse, children and grandchildren. Know a missing name or date? <a href="#share">Tell us</a>.</p></div>
+  <div class="tree-search">
+    <label for="person-search" class="sr">Find a family member</label>
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/><path d="m14 14 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="person-search" type="search" placeholder="Find a family member by name or place" autocomplete="off" aria-controls="search-results">
+    <div id="search-results" class="search-results" hidden aria-live="polite"></div>
+  </div>
+  <div class="fam-pick" id="family-pick"></div>
+  <div class="famtree" id="tree" hidden aria-live="polite"></div>
+</section>
+
+<dialog class="person-dialog" id="person-dialog" aria-labelledby="pd-name">
+  <button type="button" class="pd-close" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 4l10 10M14 4 4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="pd-scroll" id="pd-content"></div>
+</dialog>
+
 <section class="era-block wrap" id="before" aria-labelledby="before-h">
   <div class="head"><div><span class="era-tag">Era one · Time out of mind</span><h2 id="before-h">Before the records</h2></div><p class="lede">The oldest part of our story lives in songs, sayings and the tales elders told on porches and at kitchen tables. Dates are unknown here, but the people were real.</p></div>
   <div class="entries"><article class="card entry"><span class="yr">Origins</span><h3>Where we began</h3><p>Record what the family has always said about where our earliest ancestors came from: the land, the people, the language.</p></article><article class="card entry"><span class="yr">The first names</span><h3>Those we remember</h3><p>The oldest names handed down, including nicknames and "the one they called…", even when no paper ever held them.</p></article><article class="card entry"><span class="yr">Oral tradition</span><h3>Stories they told</h3><p>Sayings, songs, recipes and lessons that came down unbroken. Note who told it and who they heard it from.</p></article></div>
@@ -69,5 +86,7 @@
 </main>
 <footer id="site-footer"></footer>
 <script src="assets/site.js"></script>
+<script src="assets/family.js"></script>
+<script src="assets/tree.js"></script>
 </body>
 </html>
